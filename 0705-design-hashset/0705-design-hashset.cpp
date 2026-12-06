@@ -1,21 +1,21 @@
 class MyHashSet {
 public:
-    int arr[10000001];
+    vector<bool> arr;
 
     MyHashSet() {
-        memset(arr, -1, sizeof(arr));
+        arr.resize(1000001, false);
     }
     
     void add(int key) {
-        arr[key] = 1;
+        arr[key] = true;
     }
     
     void remove(int key) {
-        arr[key] = -1;
+        arr[key] = false;
     }
     
     bool contains(int key) {
-        return arr[key]==1;
+        return arr[key];
     }
 };
 
