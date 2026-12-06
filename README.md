@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0705-design-hashset) |
 | [0875-koko-eating-bananas](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0268-missing-number) |
+| [0705-design-hashset](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0705-design-hashset) |
 ## Quicksort
 |  |
 | ------- |
@@ -234,4 +236,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0410-split-array-largest-sum) |
+## Linked List
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0705-design-hashset) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
