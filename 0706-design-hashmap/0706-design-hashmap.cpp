@@ -1,6 +1,6 @@
 class MyHashMap {
 public:
-    int arr[1000001] = {};
+    static int arr[1000001];
     MyHashMap() {
         memset(arr, -1, sizeof(arr));
     }
@@ -17,6 +17,8 @@ public:
         arr[key] = -1;
     }
 };
+
+int MyHashMap::arr[1000001];
 
 /**
  * Your MyHashMap object will be instantiated and called as such:
