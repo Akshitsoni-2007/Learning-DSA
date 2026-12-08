@@ -1,28 +1,33 @@
 class Solution {
 public:
-    int students(vector<int> &nums, int pages){
-        int students = 1, currpage = 0;
+    bool split(vector<int>& nums, int k, int max){
+        int part = 1; 
+        long long sum = 0;
+
         for(int i = 0; i<nums.size(); i++){
-            if(currpage + nums[i] <= pages){
-                currpage += nums[i];
+            if(sum + nums[i] <= max){
+                sum += nums[i];
             }
             else{
-                students++;
-                currpage = nums[i];
+                part++;
+                sum = nums[i];
             }
-        }
-        return students;
+            if(part>k) return false;
+        } 
+        return true;
     }
+
     int splitArray(vector<int>& nums, int k) {
-        if(k>nums.size()) return -1;
+        if(nums.size()<k) return -1;
 
         int low = *max_element(nums.begin(), nums.end());
-        int high = accumulate(nums.begin(), nums.end(), 0);
+        long long high = accumulate(nums.begin(), nums.end(), 0);
 
         while(low<=high){
-            int mid = low+(high-low)/2;
-            if(students(nums, mid)>k) low = mid+1;
-            else high = mid-1;            
+            long long mid = low+(high-low)/2;
+
+            if(split(nums, k, mid)) high = mid-1;
+            else low = mid+1;
         }
         return low;
     }
