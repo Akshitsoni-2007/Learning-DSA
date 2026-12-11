@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1552-magnetic-force-between-two-balls) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0268-missing-number) |
 | [0705-design-hashset](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0706-design-hashmap) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0058-length-of-last-word](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0344-reverse-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Union-Find
