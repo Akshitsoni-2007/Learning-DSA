@@ -9,19 +9,15 @@ public:
         while (k--) {
             if (left < 0) {
                 right++;
-            }
-            else if (right >= n) {
+            } else if (right >= n) {
                 left--;
-            }
-            else if (x - arr[left] <= arr[right] - x) {
+            } else if (x - arr[left] <= arr[right] - x) {
                 left--;
-            }
-            else {
+            } else {
                 right++;
             }
         }
 
-        return vector<int>(arr.begin() + left + 1,
-                           arr.begin() + right);
+        return vector<int>(arr.begin() + left + 1, arr.begin() + right);
     }
 };
