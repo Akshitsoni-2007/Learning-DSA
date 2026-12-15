@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1901-find-a-peak-element-ii](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Two Pointers
 |  |
 | ------- |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1552-magnetic-force-between-two-balls) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1901-find-a-peak-element-ii](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1901-find-a-peak-element-ii) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Hash Table
 |  |
 | ------- |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0410-split-array-largest-sum) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## String
 |  |
 | ------- |
