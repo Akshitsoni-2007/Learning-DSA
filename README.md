@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0507-perfect-number) |
+| [1903-largest-odd-number-in-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2235-add-two-integers](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2235-add-two-integers) |
 ## Array
 |  |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0410-split-array-largest-sum) |
+| [1903-largest-odd-number-in-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## String
 |  |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0344-reverse-string) |
 | [0981-time-based-key-value-store](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0981-time-based-key-value-store) |
+| [1903-largest-odd-number-in-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Union-Find
 |  |
