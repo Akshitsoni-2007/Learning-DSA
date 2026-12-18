@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0027-remove-element) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0242-valid-anagram) |
@@ -308,4 +310,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0658-find-k-closest-elements) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
