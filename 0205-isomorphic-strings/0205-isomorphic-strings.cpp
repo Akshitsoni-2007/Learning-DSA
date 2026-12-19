@@ -1,19 +1,13 @@
 class Solution {
 public:
     bool isIsomorphic(string s, string t) {
-        unordered_map<char, char> mp1, mp2;
-        if (s.size() != t.size())
-            return false;
+        if(s.size() != t.size()) return false;
+        int a[256] = {0}, b[256] = {0};
 
-        for (int i = 0; i < s.size(); i++) {
-            if (mp1.count(s[i]) && mp1[s[i]] != t[i]) {
-                return false;
-            } else if (mp2.count(t[i]) && mp2[t[i]] != s[i]) {
-                return false;
-            } else {
-                mp1[s[i]] = t[i];
-                mp2[t[i]] = s[i];
-            }
+        for(int i = 0; i<s.size(); i++){
+            if(a[s[i]] != b[t[i]]) return false;
+            a[s[i]] = i+1;
+            b[t[i]] = i+1;
         }
         return true;
     }
