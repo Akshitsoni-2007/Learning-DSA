@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0042-trapping-rain-water) |
+| [1021-remove-outermost-parentheses](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0344-reverse-string) |
 | [0796-rotate-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0796-rotate-string) |
 | [0981-time-based-key-value-store](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0981-time-based-key-value-store) |
+| [1021-remove-outermost-parentheses](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Union-Find
@@ -321,4 +323,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0796-rotate-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
