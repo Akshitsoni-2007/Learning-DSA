@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0344-reverse-string) |
+| [0796-rotate-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0796-rotate-string) |
 | [0981-time-based-key-value-store](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0981-time-based-key-value-store) |
 | [1903-largest-odd-number-in-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -316,4 +317,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Akshitsoni-2007/Learning-DSA/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
